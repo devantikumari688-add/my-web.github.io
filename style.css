@@ -1,0 +1,70 @@
+/* Background with overlay */
+body {
+  margin: 0;
+  font-family: 'Arial', sans-serif;
+  background: url('https://images.unsplash.com/photo-1508780709619-79562169bc64')
+    no-repeat center center/cover;
+  color: white;
+  text-align: center;
+}
+
+.overlay {
+  background: rgba(0, 0, 0, 0.7);
+  min-height: 100vh;
+  padding: 20px;
+}
+
+h1 {
+  font-size: 2.5rem;
+  margin-top: 20px;
+}
+
+header p {
+  font-size: 1.2rem;
+  color: #ffcc70;
+}
+
+section {
+  margin: 40px auto;
+  max-width: 700px;
+  background: rgba(255, 255, 255, 0.018);
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 0 10px rgba(255, 255, 255);
+}
+
+h2 {
+  color: #ffd700;
+  margin-bottom: 10px;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+ul li {
+  margin: 8px 0;
+  font-size: 1.1rem;
+}
+
+button {
+  padding: 10px 20px;
+  border: none;
+  background: #ffd700;
+  color: black;
+  font-weight: bold;
+  cursor: pointer;
+  border-radius: 8px;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: orange;
+}
+
+footer {
+  margin-top: 30px;
+  font-size: 0.9rem;
+  color: #ddd;
+}
